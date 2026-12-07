@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXORA | فروشگاه اینترنتی</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="top-bar">
+    ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان
+</div>
+
+<header class="header">
+    <a href="#home" class="logo">LUXORA<span>.</span></a>
+
+    <div class="search-box">
+        <input type="search" id="searchInput" placeholder="جستجوی محصولات...">
+        <button id="searchBtn">⌕</button>
+    </div>
+
+    <div class="header-actions">
+        <button class="header-btn" id="accountBtn">♙ <span id="accountText">ورود / ثبت‌نام</span></button>
+        <button class="header-btn" id="cartBtn">
+            🛒 سبد خرید
+            <span class="cart-count" id="cartCount">۰</span>
+        </button>
+    </div>
+</header>
+
+<nav class="navbar">
+    <a href="#home">صفحه اصلی</a>
+    <a href="#categories">دسته‌بندی‌ها</a>
+    <a href="#products">محصولات</a>
+    <a href="#offers">پیشنهاد ویژه</a>
+    <a href="#footer">درباره ما</a>
+</nav>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-label">LUXORA COLLECTION</span>
+            <h1>خرید متفاوت،<br><span>تجربه‌ای بهتر</span></h1>
+            <p>جدیدترین محصولات تکنولوژی و سبک زندگی را با بهترین تجربه خرید پیدا کن.</p>
+            <a href="#products" class="primary-btn">مشاهده محصولات ←</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1000" alt="محصولات دیجیتال">
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <span>🚚</span>
+            <div><strong>ارسال سریع</strong><small>تحویل سفارش در سریع‌ترین زمان</small></div>
+        </div>
+        <div class="feature">
+            <span>🛡️</span>
+            <div><strong>ضمانت کیفیت</strong><small>خرید مطمئن و آسان</small></div>
+        </div>
+        <div class="feature">
+            <span>💳</span>
+            <div><strong>پرداخت امن</strong><small>تجربه خرید راحت</small></div>
+        </div>
+        <div class="feature">
+            <span>🎧</span>
+            <div><strong>پشتیبانی</strong><small>همراه شما در خرید</small></div>
+        </div>
+    </section>
+
+    <section class="section" id="categories">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">EXPLORE</span>
+                <h2>دسته‌بندی محصولات</h2>
+            </div>
+        </div>
+
+        <div class="categories">
+            <button class="category active" data-category="all">✦ همه محصولات</button>
+            <button class="category" data-category="digital">💻 دیجیتال</button>
+            <button class="category" data-category="mobile">📱 موبایل</button>
+            <button class="category" data-category="fashion">👕 پوشاک</button>
+            <button class="category" data-category="home">🏠 خانه و آشپزخانه</button>
+        </div>
+    </section>
+
+    <section class="section" id="offers">
+        <div class="offer-banner">
+            <div>
+                <span>LIMITED OFFER</span>
+                <h2>پیشنهادهای ویژه لوکسورا</h2>
+                <p>محصولات منتخب با قیمت‌های جذاب</p>
+            </div>
+            <a href="#products">مشاهده محصولات ←</a>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">OUR PRODUCTS</span>
+                <h2>محصولات فروشگاه</h2>
+            </div>
+            <span id="productCount"></span>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+        <div id="emptyMessage" class="empty-message" hidden>
+            محصولی پیدا نشد.
+        </div>
+    </section>
+
+</main>
+
+<footer id="footer">
+    <div class="footer-main">
+        <div>
+            <a href="#home" class="logo footer-logo">LUXORA<span>.</span></a>
+            <p>لوکسورا، تجربه‌ای متفاوت از خرید آنلاین.</p>
+        </div>
+
+        <div>
+            <h3>دسترسی سریع</h3>
+            <a href="#home">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#categories">دسته‌بندی‌ها</a>
+        </div>
+
+        <div>
+            <h3>ارتباط با ما</h3>
+            <p>ایمیل: info@luxora.ir</p>
+            <p>پشتیبانی: ۰۲۱۱۲۳۴۵۶۷۸</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        تمام حقوق این وب‌سایت متعلق به LUXORA است.
+    </div>
+</footer>
+
+<!-- Overlay -->
+
+<div class="overlay" id="overlay"></div>
+
+<!-- Cart -->
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="panel-header">
+        <h2>سبد خرید شما</h2>
+        <button class="close-btn" id="closeCart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+        <div class="total-row">
+            <strong>مبلغ کل:</strong>
+            <strong id="cartTotal">۰ تومان</strong>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">ادامه و ثبت سفارش</button>
+    </div>
+</aside>
+
+<!-- Account Modal -->
+
+<div class="modal" id="accountModal">
+    <div class="modal-content">
+        <button class="close-btn modal-close" id="closeAccount">×</button>
+
+        <div id="authSection">
+            <h2 id="authTitle">ورود به حساب کاربری</h2>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTab">ورود</button>
+                <button class="auth-tab" id="registerTab">ثبت‌نام</button>
+            </div>
+
+            <form id="accountForm">
+                <div id="nameField" hidden>
+                    <label>نام و نام خانوادگی</label>
+                    <input type="text" id="userName" placeholder="نام کامل">
+                </div>
+
+                <label>شماره موبایل</label>
+                <input type="tel" id="userPhone" placeholder="09123456789" pattern="09[0-9]{9}" required>
+
+                <label>رمز عبور</label>
+                <input type="password" id="userPassword" placeholder="حداقل ۶ کاراکتر" minlength="6" required>
+
+                <button type="submit" class="checkout-btn" id="authSubmit">ورود</button>
+            </form>
+        </div>
+
+        <div id="profileSection" hidden>
+            <div class="profile-icon">♙</div>
+            <h2 id="profileName"></h2>
+            <p id="profilePhone"></p>
+            <p class="profile-message">به حساب کاربری لوکسورا خوش آمدید.</p>
+            <button class="logout-btn" id="logoutBtn">خروج از حساب کاربری</button>
+        </div>
+    </div>
+</div>
+
+<!-- Checkout Modal -->
+
+<div class="modal" id="checkoutModal">
+    <div class="modal-content">
+        <button class="close-btn modal-close" id="closeCheckout">×</button>
+
+        <h2>اطلاعات ارسال سفارش</h2>
+
+        <form id="checkoutForm">
+            <label>نام و نام خانوادگی</label>
+            <input type="text" id="fullName" required>
+
+            <label>شماره موبایل</label>
+            <input type="tel" id="phone" pattern="09[0-9]{9}" required>
+
+            <label>استان</label>
+            <select id="province" required>
+                <option value="">انتخاب استان</option>
+            </select>
+
+            <label>شهر</label>
+            <select id="city" required disabled>
+                <option value="">ابتدا استان را انتخاب کنید</option>
+            </select>
+
+            <label>آدرس کامل</label>
+            <textarea id="address" required placeholder="خیابان، کوچه، پلاک و واحد"></textarea>
+
+            <label>کد پستی</label>
+            <input type="text" id="postalCode" pattern="[0-9]{10}" required>
+
+            <div class="checkout-summary">
+                <span>مبلغ سفارش:</span>
+                <strong id="checkoutTotal">۰ تومان</strong>
+            </div>
+
+            <button type="submit" class="checkout-btn">ثبت سفارش</button>
+        </form>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
